@@ -1,9 +1,9 @@
-import NavMenu from './components/NavMenu';
-import About from './components/About';
-import Projects from './components/Projects';
-import Features from './components/Features';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
+import NavMenu from './components/NavMenu.jsx';
+import About from './components/About.jsx';
+import Projects from './components/Projects.jsx';
+import Features from './components/Features.jsx';
+import Contact from './components/Contact.jsx';
+import Footer from './components/Footer.jsx';
 
 import projectImg01 from './components/images/project/caw.png';
 import projectImg02 from './components/images/project/cr.png';
