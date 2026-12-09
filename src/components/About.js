@@ -1,5 +1,5 @@
 import React from 'react';
-import Typed from 'react-typed';
+import { ReactTyped } from 'react-typed';
 import aboutImg from '../components/images/framed-self.png';
 import '../styles/custom.css';
 
@@ -26,7 +26,7 @@ const About = () => {
                   <h3 id="opening2" style={{ marginBottom: '25px' }}>
                     A little bit more info about myself, ...
                   </h3>
-                  <Typed
+                  <ReactTyped
                     strings={[
                       'I am A Full Stack Web Developer',
                       'I am An Amazon Certified Cloud Practitioner',
@@ -38,7 +38,7 @@ const About = () => {
                     loop
                   >
                     <input type="text" className="typedspan" />
-                  </Typed>
+                  </ReactTyped>
                 </div>
               </div>
               <p
